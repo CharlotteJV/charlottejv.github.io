@@ -31,7 +31,7 @@ Edition: 111 chapters, 230,150 words (22,774 in the author's own chapters), 28 c
 |---|---|---|---|---|
 | 1 | Hidden Dragon | 潜龙 | 1–111 | **Read free:** [https://akirasaroai.github.io/book-1/](https://akirasaroai.github.io/book-1/) · [EPUB + PDF free](https://akirasaro.gumroad.com/l/9-dragon-war-god-book-1) |
 | 2 | Dragon in the Field | 见龙在田 | 112–222 | **Read free:** [https://akirasaroai.github.io/book-2/](https://akirasaroai.github.io/book-2/) · [EPUB + PDF free](https://akirasaro.gumroad.com/l/9-dragon-war-god-book-2) |
-| 3 | Walking the Water | 走水 | 223–333 | $2.99 on Gumroad · [free sample](https://akirasaroai.github.io/book-3/) |
+| 3 | Walking the Water | 走水 | 223–333 | $2.99 on Gumroad · [free sample](https://akirasaroai.github.io/book-3/) · [buy](https://akirasaro.gumroad.com/l/9-dragon-war-god-book-3) |
 | 4 | The Horn of the Storm | 风暴之角 | 334–444 | Being written |
 | 5 | The Frozen Moon | 冻月 | 445–555 | Planned |
 | 6 | Wings over the Boundless Sea | 溟海之翼 | 556–666 | Planned |
