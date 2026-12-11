@@ -30,8 +30,8 @@ Edition: 111 chapters, 230,150 words (22,774 in the author's own chapters), 28 c
 | # | Title | Chinese | Chapters | Status |
 |---|---|---|---|---|
 | 1 | Hidden Dragon | 潜龙 | 1–111 | **Read free:** [https://akirasaroai.github.io/book-1/](https://akirasaroai.github.io/book-1/) |
-| 2 | Dragon in the Field | 见龙在田 | 112–222 | Being written |
-| 3 | Walking the Water | 走水 | 223–333 | Planned |
+| 2 | Dragon in the Field | 见龙在田 | 112–222 | **Read free:** [https://akirasaroai.github.io/book-2/](https://akirasaroai.github.io/book-2/) |
+| 3 | Walking the Water | 走水 | 223–333 | Being written |
 | 4 | The Horn of the Storm | 风暴之角 | 334–444 | Planned |
 | 5 | The Frozen Moon | 冻月 | 445–555 | Planned |
 | 6 | Wings over the Boundless Sea | 溟海之翼 | 556–666 | Planned |
@@ -39,7 +39,7 @@ Edition: 111 chapters, 230,150 words (22,774 in the author's own chapters), 28 c
 | 8 | The Dotted Eye | 点睛 | 778–888 | Planned |
 | 9 | Nine Dragons, No Crown | 群龙无首 | 889–999 | Planned |
 
-Saga progress: **111 of 999 chapters published (11.1%)**. New books are added as they are finished.
+Saga progress: **222 of 999 chapters published (22.2%)**. New books are added as they are finished.
 
 ## What's on the site
 
